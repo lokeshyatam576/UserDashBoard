@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Priya Kumar",
+      "username": "priya",
+      "email": "priya@example.com",
+      "phone": "+911234567890",
+      "website": "https://priya.dev",
+      "isActive": true,
+      "skills": [
+        "React",
+        "TypeScript"
+      ],
+      "availableSlots": [
+        "2025-12-15T09:00:00.000Z"
+      ],
+      "address": {
+        "street": "123 MG Road",
+        "city": "Bengaluru",
+        "zipcode": "560001"
+      },
+      "company": {
+        "name": "Acme Co"
+      },
+      "role": "Editor"
+    },
+    {
+      "name": "YATAM LOKESH",
+      "username": "lokesh",
+      "email": "lokeshpavan576@gmail.com",
+      "phone": "7674842775",
+      "website": "https://lokesh.dev",
+      "isActive": true,
+      "skills": [
+        "nodejs",
+        "java"
+      ],
+      "availableSlots": [],
+      "address": {
+        "street": "4-7 pillavari Street yallavani garuvu palakol",
+        "city": "PALAKOL WEST GODAVARI DISTRICT",
+        "zipcode": "534260"
+      },
+      "company": {
+        "name": "Accenture"
+      },
+      "role": "Editor",
+      "id": "aNNe393"
+    },
+    {
+      "name": "honey",
+      "username": "honey",
+      "email": "honey@gmail.com",
+      "phone": "5454654854",
+      "website": "https://honey.dev",
+      "isActive": true,
+      "skills": [
+        "pyton"
+      ],
+      "availableSlots": [],
+      "address": {
+        "street": "kadapa",
+        "city": "razole",
+        "zipcode": "878787"
+      },
+      "company": {
+        "name": "Tcs"
+      },
+      "role": "Viewer",
+      "id": "YZkUWJn"
+    }
+  ]
+}
